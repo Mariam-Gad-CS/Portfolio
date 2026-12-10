@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#currently-learning">Currently Learning</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <a href="#languages">Languages</a>
+        <button id="theme-btn">Dark Mode</button>
+    </nav>
+
+    <header>
+        <h1>Mariam Gad</h1>
+        <p>Computer Science Student | Aspiring Developer</p>
+        <div class="hero-actions">
+            <a href="#projects" class="btn-primary">View My Projects</a>
+            <a href="#contact" class="btn-secondary">Contact Me</a>
+        </div>
+    </header>
+
+    <section id="about">    
+      <h2>About me</h2>
+      <p>I am a Computer Science student at Mansoura University, currently in
+         my second year. I am passionate about programming 
+        and technology, and I enjoy learning new concepts and improving
+         my problem-solving skills.</P>
+      <p>I am currently building my knowledge in programming, software development, 
+        and computer science fundamentals. I am always looking for
+         opportunities to learn, grow, and apply my knowledge through practical projects.</p>
+
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+        <p class="edu-university"><strong>Mansoura University</strong></p>
+        <p><strong>Faculty of Computers and Information</strong></p>
+        <p class="edu-year"><strong>Second Year Student</strong></p>
+        <ul>
+            <li>Programming: C, C++, OOP</li>
+            <li>Mathematics: Linear Algebra, Discrete Mathematics</li>
+            <li>Computer Science: Data Structures & Algorithms</li>
+            <li>Web Fundamentals (HTML, CSS, JavaScript)</li>
+        </ul>
+    </section>
+
+    <section id="currently-learning">
+    <h2>Currently Learning</h2>
+    <ul class="skills-list expandable-list">
+        <li>
+            <details>
+                <summary>HTML</summary>
+                <p>Semantic tags, forms, tables, links, and structuring clean accessible pages.</p>
+            </details>
+        </li>
+        <li>
+            <details>
+                <summary>C++</summary>
+                <p>Variables, control flow, functions, arrays, pointers, and object-oriented basics.</p>
+            </details>
+        </li>
+        <li>
+            <details>
+                <summary>Algorithms</summary>
+                <p>Step-by-step problem solving, sorting/searching logic, and time/space complexity thinking.</p>
+            </details>
+        </li>
+        <li>
+            <details>
+                <summary>Data Structures</summary>
+                <p>Arrays, stacks, queues, linked lists, trees, and choosing the right structure.</p>
+            </details>
+        </li>
+        <li>
+            <details>
+                <summary>Problem Solving</summary>
+                <p>Breaking down coding challenges, tracing edge cases, and writing structured solutions.</p>
+            </details>
+        </li>
+    </ul>
+</section>
+
+    <section id="experience">
+        <h2>Academic Activities</h2>
+        <div class="card">
+            <h3>Academic & Practice Work</h3>
+            <p>Worked on programming exercises, and small practice projects.</p>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="card">
+            <h3>Personal Portfolio Website</h3>
+            <p>Created a clean personal portfolio page using HTML, CSS, and JavaScript to present my background and skills.</p>
+        </div>
+    </section>
+
+    <section id="languages">
+        <h2>Languages</h2>
+        <ul class="skills-list">
+            <li>Arabic <small>Native</small></li>
+            <li>English <small>Good / Academic Reading</small></li>
+            <li>Japanese <small>Beginner</small></li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>Feel free to reach out for collaboration, questions, or opportunities:</p>
+        
+        <div class="contact-info">
+         <p>
+           <span class="contact-label">Email:</span>
+           <a href="mailto:mariamgad2007CIS@gmail.com" class="contact-email">mariamgad2007CIS@gmail.com</a>
+        </p>
+        </div>
+
+        <form id="contact-form">
+            <input type="text" id="sender-name" placeholder="Your Name" required>
+            <input type="email" id="sender-email" placeholder="Your Email" required>
+            <textarea id="sender-message" rows="4" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+        <p id="form-status"></p>
+    </section>
+    
+    <footer>
+    <p>&copy; 2026 Mariam Gad | Built with HTML, CSS &amp; JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,425 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* الوضع الأساسي: Light Mode */
+body {
+    background-color: #E5E7EB;
+    color: #0F172A;
+    line-height: 1.6;
+}
+
+/* شريط التنقل */
+nav {
+    background-color: #F3F4F6;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #CBD5E1;
+}
+
+nav a {
+    color: #0B1324;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #0284C7;
+}
+
+#theme-btn {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 5px;
+    background-color: #38BDF8;
+    color: #0B1324;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#theme-btn:hover {
+    background-color: #7DD3FC;
+}
+
+/* الهيدر */
+header {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #F3F4F6;
+    border-bottom: 1px solid #CBD5E1;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+    color: #0B1324;
+    text-align: center;
+}
+
+header p {
+    color: #334155;
+    max-width: 650px;
+    margin: 10px auto 0;
+    text-align: center;
+}
+
+.hero-actions {
+    margin-top: 18px;
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.btn-primary,
+.btn-secondary {
+    display: inline-block;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.btn-primary {
+    background-color: #38BDF8;
+    color: #0B1324;
+}
+
+.btn-primary:hover {
+    background-color: #7DD3FC;
+}
+
+.btn-secondary {
+    background-color: #FFFFFF;
+    color: #0284C7;
+    border: 1px solid #38BDF8;
+}
+
+.btn-secondary:hover {
+    background-color: #E0F2FE;
+}
+
+/* الأقسام المنفصلة */
+section {
+    max-width: 800px;
+    margin: 28px auto;
+    padding: 25px;
+    background-color: #FFFFFF;
+    color: #0F172A;
+    border: 1px solid #94A3B8;
+    border-radius: 10px;
+}
+
+h2 {
+    margin-bottom: 15px;
+    color: #0B1324;
+    border-bottom: 2px solid #38BDF8;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+#about p,
+#languages p {
+    color: #334155;
+    margin-top: 10px;
+    text-align: justify;
+}
+
+ul {
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+/* تفاصيل Education */
+.edu-university {
+    font-size: 1.05rem;
+    color: #0284C7;
+    margin-bottom: 4px;
+}
+
+.edu-year {
+    color: #475569;
+    font-size: 0.95rem;
+    margin-bottom: 10px;
+}
+
+/* المهارات و Currently Learning */
+.skills-list {
+    list-style: none;
+    margin-left: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.skills-list li {
+    background-color: #FFFFFF;
+    color: #0F172A;
+    border: 1px solid #CBD5E1;
+    border-left: 4px solid #38BDF8;
+    padding: 10px 15px;
+    border-radius: 6px;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.skills-list li small {
+    color: #475569;
+    font-size: 0.85rem;
+}
+
+.expandable-list details {
+    width: 100%;
+}
+
+.expandable-list summary {
+    cursor: pointer;
+    font-weight: bold;
+    list-style: none;
+}
+
+.expandable-list summary::-webkit-details-marker {
+    display: none;
+}
+
+.expandable-list details p {
+    margin-top: 8px;
+    font-weight: normal;
+    font-size: 0.92rem;
+    line-height: 1.5;
+    color: #334155;
+}
+
+/* الكروت */
+.card {
+    background-color: #FFFFFF;
+    padding: 15px;
+    border: 1px solid #CBD5E1;
+    border-left: 4px solid #38BDF8;
+    margin-top: 15px;
+    border-radius: 6px;
+}
+
+.card h3 {
+    color: #0B1324;
+    font-size: 1.15rem;
+    margin-bottom: 6px;
+}
+
+.card p {
+    color: #334155;
+    margin-top: 5px;
+}
+
+/* قسم التواصل */
+.contact-info {
+    margin: 15px 0;
+    padding: 12px 15px;
+    background-color: #F8FAFC;
+    border: 1px solid #64748B;
+    border-left: 4px solid #38BDF8;
+    border-radius: 6px;
+}
+
+.contact-label {
+    color: #475569;
+    font-weight: bold;
+    margin-right: 6px;
+}
+
+.contact-email {
+    color: #0284C7;
+    text-decoration: none;
+    word-break: break-word;
+    font-weight: 400;
+}
+
+.contact-email:hover {
+    text-decoration: underline;
+}
+
+#contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+#contact-form input,
+#contact-form textarea {
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #94A3B8;
+    background-color: #FFFFFF;
+    color: #0F172A;
+    font-size: 1rem;
+}
+
+#contact-form input:focus,
+#contact-form textarea:focus {
+    outline: none;
+    border-color: #38BDF8;
+}
+
+#contact-form button {
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background-color: #38BDF8;
+    color: #0B1324;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+#contact-form button:hover {
+    background-color: #7DD3FC;
+}
+
+#form-status {
+    margin-top: 12px;
+    color: #0284C7;
+    font-weight: bold;
+}
+
+/* الفوتر */
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    background-color: #F3F4F6;
+    color: #0F172A;
+    border-top: 1px solid #CBD5E1;
+}
+
+/* أوبشن Dark Mode */
+body.dark-mode {
+    background-color: #0F1115;
+    color: #EDEFF2;
+}
+
+body.dark-mode nav,
+body.dark-mode header,
+body.dark-mode footer {
+    background-color: #12161F;
+    color: #EDEFF2;
+    border-color: #262C3A;
+}
+
+body.dark-mode nav a {
+    color: #EDEFF2;
+}
+
+body.dark-mode nav a:hover {
+    color: #38BDF8;
+}
+
+body.dark-mode header p,
+body.dark-mode #about p,
+body.dark-mode #languages p,
+body.dark-mode .card p,
+body.dark-mode .expandable-list details p {
+    color: #C7CFD9;
+}
+
+body.dark-mode .btn-secondary {
+    background-color: transparent;
+    color: #38BDF8;
+    border-color: #38BDF8;
+}
+
+body.dark-mode .btn-secondary:hover {
+    background-color: rgba(56, 189, 248, 0.12);
+}
+
+body.dark-mode section {
+    background-color: #12161F;
+    color: #EDEFF2;
+    border: 1px solid #262C3A;
+}
+
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode .card h3 {
+    color: #EDEFF2;
+}
+
+body.dark-mode .edu-university,
+body.dark-mode .contact-email,
+body.dark-mode #form-status {
+    color: #38BDF8;
+}
+
+body.dark-mode .edu-year,
+body.dark-mode .skills-list li small,
+body.dark-mode .contact-label {
+    color: #9FB0C3;
+}
+
+body.dark-mode .card,
+body.dark-mode .skills-list li {
+    background-color: #141923;
+    color: #EDEFF2;
+    border: 1px solid #262C3A;
+    border-left: 3px solid #38BDF8;
+}
+
+body.dark-mode .contact-info {
+    background-color: #0E121A;
+    border: 1px solid #262C3A;
+    border-left: 3px solid #38BDF8;
+}
+
+body.dark-mode #contact-form input,
+body.dark-mode #contact-form textarea {
+    background-color: #0F1115;
+    color: #EDEFF2;
+    border-color: #262C3A;
+}
+
+body.dark-mode #theme-btn,
+body.dark-mode #contact-form button,
+body.dark-mode .btn-primary {
+    background-color: #38BDF8;
+    color: #0F1115;
+}
+
+body.dark-mode #theme-btn:hover,
+body.dark-mode #contact-form button:hover,
+body.dark-mode .btn-primary:hover {
+    background-color: #7DD3FC;
+}
+
+/* الموبايل */
+@media (max-width: 600px) {
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+        padding: 12px;
+    }
+
+    nav a {
+        margin: 0 6px;
+    }
+
+    section {
+        margin: 16px 12px;
+        padding: 18px;
+    }
+
+    header h1 {
+        font-size: 1.8rem;
+    }
+}
