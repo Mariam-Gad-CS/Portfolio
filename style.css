@@ -331,6 +331,9 @@ body.dark-mode .card p,
 body.dark-mode .expandable-list details p {
     color: #C7CFD9;
 }
+body.dark-mode header h1 {
+    color: #EDEFF2;
+}
 
 body.dark-mode .btn-secondary {
     background-color: transparent;
